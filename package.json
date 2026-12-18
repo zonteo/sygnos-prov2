@@ -1,0 +1,13 @@
+{
+  "name": "sygnos-pro",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SYGNOS Pro v2 - gestion des notes scolaires (CAFOP 1 Bouaké)",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
